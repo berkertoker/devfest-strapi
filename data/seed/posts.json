@@ -1,0 +1,66 @@
+[
+  {
+    "title": "React 19 ile Gelen Yenilikler",
+    "slug": "react-19-ile-gelen-yenilikler",
+    "excerpt": "React 19'un sundugu yeni ozellikler, Server Components, Actions ve daha fazlasi hakkinda detayli bir inceleme.",
+    "content": "## React 19 Neler Getiriyor?\n\nReact 19, frontend gelistirme dunyasinda onemli degisiklikler getiriyor. Bu yazida, en onemli yenilikleri inceleyecegiz.\n\n### Server Components\n\nServer Components, React uygulamalarinda sunucu tarafinda render edilen bilesenler olusturmaniza olanak tanir. Bu, ilk yukleme suresini onemli olcude azaltir.\n\n### Actions\n\nActions, form islemlerini ve veri mutasyonlarini yonetmenin yeni bir yolunu sunar. `useActionState` hook'u ile form durumunu kolayca yonetebilirsiniz.\n\n### use() Hook\n\nYeni `use()` hook'u, Promise'leri ve Context'leri daha esnek bir sekilde kullanmanizi saglar.\n\n```jsx\nfunction UserProfile({ userPromise }) {\n  const user = use(userPromise);\n  return <h1>{user.name}</h1>;\n}\n```\n\n### Sonuc\n\nReact 19, modern web uygulamalari gelistirmek icin guclu araclar sunuyor. Server Components ve Actions ile hem performans hem de gelistirici deneyimi iyilesiyor.",
+    "authorIndex": 1,
+    "categorySlug": "web-development"
+  },
+  {
+    "title": "Kubernetes ile Mikroservis Mimarisi",
+    "slug": "kubernetes-ile-mikroservis-mimarisi",
+    "excerpt": "Kubernetes uzerinde olceklenebilir mikroservis mimarisi kurulumu ve yonetimi icin kapsamli rehber.",
+    "content": "## Kubernetes Nedir?\n\nKubernetes (K8s), konteyner orkestrasyon platformudur. Mikroservis mimarisinde uygulamalarinizi olceklendirmek ve yonetmek icin ideal bir cozumdur.\n\n### Temel Kavramlar\n\n- **Pod**: En kucuk deploy edilebilir birim\n- **Service**: Pod'lara erisim saglayan soyutlama\n- **Deployment**: Pod'larin deklaratif yonetimi\n- **Ingress**: Dis trafik yonetimi\n\n### Ornek Deployment\n\n```yaml\napiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: api-service\nspec:\n  replicas: 3\n  selector:\n    matchLabels:\n      app: api\n  template:\n    metadata:\n      labels:\n        app: api\n    spec:\n      containers:\n      - name: api\n        image: myapp/api:latest\n        ports:\n        - containerPort: 8080\n```\n\n### Best Practices\n\n1. Her mikroservis icin ayri namespace kullanin\n2. Resource limits tanimlayin\n3. Health check'ler ekleyin\n4. Horizontal Pod Autoscaler kullanin",
+    "authorIndex": 2,
+    "categorySlug": "cloud-devops"
+  },
+  {
+    "title": "Flutter ile Cross-Platform Uygulama Gelistirme",
+    "slug": "flutter-ile-cross-platform-uygulama-gelistirme",
+    "excerpt": "Flutter frameworku ile tek kod tabanindan iOS ve Android uygulamalari gelistirmenin temelleri.",
+    "content": "## Flutter Nedir?\n\nFlutter, Google tarafindan gelistirilen acik kaynakli bir UI toolkit'tir. Tek bir kod tabanindan iOS, Android, web ve masaustu uygulamalari olusturabilirsiniz.\n\n### Neden Flutter?\n\n- **Hot Reload**: Degisiklikleri aninda gorun\n- **Widget Sistemi**: Esnek ve kompozit UI olusturma\n- **Native Performans**: Dart dilinin AOT derleme ozelligi\n- **Zengin Ekosistem**: Binlerce paket ve plugin\n\n### Ilk Flutter Uygulamasi\n\n```dart\nimport 'package:flutter/material.dart';\n\nvoid main() {\n  runApp(const MyApp());\n}\n\nclass MyApp extends StatelessWidget {\n  const MyApp({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return MaterialApp(\n      home: Scaffold(\n        appBar: AppBar(title: const Text('DevFest 2024')),\n        body: const Center(\n          child: Text('Merhaba Flutter!'),\n        ),\n      ),\n    );\n  }\n}\n```\n\n### State Management\n\nFlutter'da state yonetimi icin pek cok secenek vardir:\n- Provider\n- Riverpod\n- BLoC\n- GetX",
+    "authorIndex": 3,
+    "categorySlug": "mobile-development"
+  },
+  {
+    "title": "TensorFlow ile Goruntu Siniflandirma",
+    "slug": "tensorflow-ile-goruntu-siniflandirma",
+    "excerpt": "TensorFlow ve Keras kullanarak sifirdan bir goruntu siniflandirma modeli olusturma rehberi.",
+    "content": "## Goruntu Siniflandirma Nedir?\n\nGoruntu siniflandirma, bir goruntuyu onceden tanimlanmis kategorilere atama islemidir. Derin ogrenme ile bu islem cok daha etkili hale gelmistir.\n\n### Gerekli Kutuphaneler\n\n```python\nimport tensorflow as tf\nfrom tensorflow import keras\nfrom tensorflow.keras import layers\nimport numpy as np\n```\n\n### Model Olusturma\n\n```python\nmodel = keras.Sequential([\n    layers.Conv2D(32, (3, 3), activation='relu', input_shape=(224, 224, 3)),\n    layers.MaxPooling2D((2, 2)),\n    layers.Conv2D(64, (3, 3), activation='relu'),\n    layers.MaxPooling2D((2, 2)),\n    layers.Conv2D(64, (3, 3), activation='relu'),\n    layers.Flatten(),\n    layers.Dense(64, activation='relu'),\n    layers.Dense(10, activation='softmax')\n])\n\nmodel.compile(\n    optimizer='adam',\n    loss='sparse_categorical_crossentropy',\n    metrics=['accuracy']\n)\n```\n\n### Egitim\n\n```python\nhistory = model.fit(\n    train_images, \n    train_labels, \n    epochs=10,\n    validation_data=(test_images, test_labels)\n)\n```\n\n### Transfer Learning\n\nOnceden egitilmis modelleri kullanarak daha az veri ile daha iyi sonuclar alabilirsiniz.",
+    "authorIndex": 4,
+    "categorySlug": "ai-machine-learning"
+  },
+  {
+    "title": "TypeScript Best Practices 2024",
+    "slug": "typescript-best-practices-2024",
+    "excerpt": "Modern TypeScript projelerinde uygulamaniz gereken en iyi pratikler ve tip guvenligi stratejileri.",
+    "content": "## TypeScript Neden Onemli?\n\nTypeScript, JavaScript'e statik tip kontrolu ekleyerek daha guvenli ve surdurulebilir kod yazmanizi saglar.\n\n### Strict Mode Kullanin\n\n```json\n{\n  \"compilerOptions\": {\n    \"strict\": true,\n    \"noImplicitAny\": true,\n    \"strictNullChecks\": true\n  }\n}\n```\n\n### Tip Tanimlama Best Practices\n\n#### Interface vs Type\n\n```typescript\n// Objeler icin interface tercih edin\ninterface User {\n  id: string;\n  name: string;\n  email: string;\n}\n\n// Union ve intersection icin type kullanin\ntype Status = 'pending' | 'approved' | 'rejected';\ntype AdminUser = User & { role: 'admin' };\n```\n\n### Utility Types\n\n```typescript\n// Partial - tum propertyleri opsiyonel yapar\ntype UpdateUserDto = Partial<User>;\n\n// Pick - belirli propertyleri secer\ntype UserPreview = Pick<User, 'id' | 'name'>;\n\n// Omit - belirli propertyleri cikarir\ntype CreateUserDto = Omit<User, 'id'>;\n```\n\n### Generic Kullanimi\n\n```typescript\nfunction getFirst<T>(arr: T[]): T | undefined {\n  return arr[0];\n}\n\nconst firstNumber = getFirst([1, 2, 3]); // number\nconst firstName = getFirst(['a', 'b']); // string\n```",
+    "authorIndex": 0,
+    "categorySlug": "best-practices"
+  },
+  {
+    "title": "Next.js 14 App Router Detayli Inceleme",
+    "slug": "nextjs-14-app-router-detayli-inceleme",
+    "excerpt": "Next.js 14'un App Router mimarisi, Server Actions ve caching stratejileri hakkinda kapsamli bir rehber.",
+    "content": "## App Router Nedir?\n\nNext.js 13 ile tanitilan ve 14'te olgunlasan App Router, dosya tabanli routing sisteminin evrimidir.\n\n### Klasor Yapisi\n\n```\napp/\n  layout.tsx\n  page.tsx\n  blog/\n    page.tsx\n    [slug]/\n      page.tsx\n  api/\n    route.ts\n```\n\n### Server Components\n\nApp Router'da tum bilesenler varsayilan olarak Server Component'tir:\n\n```tsx\n// Bu bir Server Component\nasync function BlogPosts() {\n  const posts = await db.posts.findMany();\n  \n  return (\n    <ul>\n      {posts.map(post => (\n        <li key={post.id}>{post.title}</li>\n      ))}\n    </ul>\n  );\n}\n```\n\n### Server Actions\n\n```tsx\nasync function createPost(formData: FormData) {\n  'use server';\n  \n  const title = formData.get('title');\n  await db.posts.create({ data: { title } });\n  revalidatePath('/blog');\n}\n```\n\n### Caching\n\nNext.js 14'te dort farkli cache katmani vardir:\n1. Request Memoization\n2. Data Cache\n3. Full Route Cache\n4. Router Cache",
+    "authorIndex": 1,
+    "categorySlug": "web-development"
+  },
+  {
+    "title": "GitHub Actions ile CI/CD Pipeline",
+    "slug": "github-actions-ile-cicd-pipeline",
+    "excerpt": "GitHub Actions kullanarak otomatik test, build ve deployment pipeline'i olusturma rehberi.",
+    "content": "## GitHub Actions Nedir?\n\nGitHub Actions, repository'nizde otomatik is akislari (workflow) olusturmanizi saglayan bir CI/CD platformudur.\n\n### Temel Workflow Yapisi\n\n```yaml\nname: CI/CD Pipeline\n\non:\n  push:\n    branches: [main]\n  pull_request:\n    branches: [main]\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      \n      - name: Setup Node.js\n        uses: actions/setup-node@v4\n        with:\n          node-version: '20'\n          cache: 'npm'\n      \n      - name: Install dependencies\n        run: npm ci\n      \n      - name: Run tests\n        run: npm test\n      \n      - name: Run linter\n        run: npm run lint\n\n  build:\n    needs: test\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      \n      - name: Build\n        run: npm run build\n      \n      - name: Upload artifact\n        uses: actions/upload-artifact@v4\n        with:\n          name: build\n          path: dist/\n```\n\n### Secrets Yonetimi\n\nHassas bilgileri GitHub Secrets ile yonetin ve workflow'larda `${{ secrets.SECRET_NAME }}` ile erisin.",
+    "authorIndex": 2,
+    "categorySlug": "cloud-devops"
+  },
+  {
+    "title": "Clean Code Prensipleri",
+    "slug": "clean-code-prensipleri",
+    "excerpt": "Robert C. Martin'in Clean Code prensiplerinin modern yazilim gelistirmeye uygulanmasi.",
+    "content": "## Clean Code Nedir?\n\nClean Code, okunabilir, anlasilabilir ve degistirilebilir kod yazma sanatidir.\n\n### Anlamli Isimlendirme\n\n```javascript\n// Kotu\nconst d = new Date();\nconst x = users.filter(u => u.a > 18);\n\n// Iyi\nconst currentDate = new Date();\nconst adultUsers = users.filter(user => user.age > 18);\n```\n\n### Fonksiyonlar\n\n1. **Tek Sorumluluk**: Her fonksiyon tek bir is yapmali\n2. **Kucuk Olmali**: Ideal olarak 20 satirdan az\n3. **Parametre Sayisi**: 3'ten fazla parametre kullanmayin\n\n```javascript\n// Kotu\nfunction processUser(name, email, age, address, phone, role) { ... }\n\n// Iyi\nfunction processUser(userDetails) {\n  const { name, email, age, address, phone, role } = userDetails;\n  ...\n}\n```\n\n### DRY (Don't Repeat Yourself)\n\nTekrarlanan kod bloglarini fonksiyonlara cikarin.\n\n### SOLID Prensipleri\n\n- **S**ingle Responsibility\n- **O**pen/Closed\n- **L**iskov Substitution\n- **I**nterface Segregation\n- **D**ependency Inversion\n\n### Yorumlar\n\nIyi kod kendini aciklar. Yorumlar sadece \"neden\" sorusunu yanitmali, \"ne\" sorusunu degil.",
+    "authorIndex": 0,
+    "categorySlug": "best-practices"
+  }
+]

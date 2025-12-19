@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Web Geliştirme",
+    "slug": "web-development",
+    "description": "Frontend ve backend web gelistirme teknolojileri, frameworkler ve best practice'ler."
+  },
+  {
+    "name": "Mobil Geliştirme",
+    "slug": "mobile-development",
+    "description": "Android, iOS ve cross-platform mobil uygulama gelistirme."
+  },
+  {
+    "name": "Bulut ve DevOps",
+    "slug": "cloud-devops",
+    "description": "Bulut teknolojileri, CI/CD, konteynerizasyon ve altyapi yonetimi."
+  },
+  {
+    "name": "Yapay Zeka ve Makine Öğrenmesi",
+    "slug": "ai-machine-learning",
+    "description": "Yapay zeka, makine ogrenmesi ve derin ogrenme konulari."
+  },
+  {
+    "name": "En İyi Uygulamalar",
+    "slug": "best-practices",
+    "description": "Yazilim gelistirme en iyi pratikleri, temiz kod ve tasarim desenleri."
+  }
+]

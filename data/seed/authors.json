@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Ahmet Yilmaz",
+    "bio": "Senior Software Engineer at Google. 10+ yillik deneyime sahip, cloud ve mikroservis mimarisi uzmani.",
+    "email": "ahmet.yilmaz@example.com"
+  },
+  {
+    "name": "Elif Demir",
+    "bio": "Frontend Developer ve UI/UX Designer. React ve Vue.js konularinda uzman, acik kaynak projelere katkilar sagliyor.",
+    "email": "elif.demir@example.com"
+  },
+  {
+    "name": "Mehmet Kaya",
+    "bio": "DevOps Engineer ve Cloud Architect. AWS ve GCP sertifikali, Kubernetes ve Docker uzmani.",
+    "email": "mehmet.kaya@example.com"
+  },
+  {
+    "name": "Zeynep Arslan",
+    "bio": "Mobile Developer ve Flutter GDE. Android ve iOS platformlarinda 8 yillik deneyim.",
+    "email": "zeynep.arslan@example.com"
+  },
+  {
+    "name": "Can Ozturk",
+    "bio": "AI/ML Engineer ve Data Scientist. TensorFlow ve PyTorch ile derin ogrenme projeleri gelistiriyor.",
+    "email": "can.ozturk@example.com"
+  }
+]
